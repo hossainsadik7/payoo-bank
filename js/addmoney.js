@@ -1,15 +1,12 @@
 document.getElementById('add-money').addEventListener('click',
     function(event){
              event.preventDefault();
-             const addAmount = document.getElementById('amount').value;
-             const convertedAmount = parseFloat(addAmount);
-             const pinNumber = document.getElementById('pin-number').value;
-             const convertedPin =parseFloat(pinNumber);
-             const balance = document.getElementById('mainBalance').innerText;
-             const convertedMainBalance = parseFloat(balance);
+             const Amount = getInputValue('amount');
+             const convertedPin =getInputValue('pin-number');
+             const MainBalance = getInnerText('mainBalance');
             
              if(convertedPin===1234){
-                  const sum = convertedMainBalance+convertedAmount;
+                  const sum = MainBalance+Amount;
                   document.getElementById('mainBalance').innerText=sum;
                   
              }
